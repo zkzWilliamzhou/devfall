@@ -1,5 +1,7 @@
 # devfall
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 **devfall - Advanced developer tool.**
 
 ## Description
@@ -15,9 +17,9 @@ devfall is a professional developer tool providing advanced functionality.
 ## Installation
 
 ```bash
-pip install devfall
+pip install "git+https://github.com/zkzWilliamzhou/devfall.git"
 # or
-npm install devfall
+npm installNone github:zkzWilliamzhou/devfall
 ```
 
 ## Usage
